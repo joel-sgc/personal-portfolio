@@ -56,6 +56,18 @@ export default defineConfig(({ command, mode }): UserConfig => {
       'import.meta.env.NTFY_TOPIC': JSON.stringify(process.env.NTFY_TOPIC),
       'import.meta.env.NTFY_API_KEY': JSON.stringify(process.env.NTFY_API_KEY),
     },
+    build: {
+      rollupOptions: {
+        output: {
+          assetFileNames: (assetInfo) => {
+            if (assetInfo.names.includes('graphic.svg')) {
+              return 'assets/official-logo.svg';
+            }
+            return 'assets/[name].[hash].[ext]';
+          },
+        },
+      },
+    },
 
     /**
      * This is an advanced setting. It improves the bundling of your server code. To use it, make sure you understand when your consumed packages are dependencies or dev dependencies. (otherwise things will break in production)

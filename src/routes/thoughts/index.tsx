@@ -1,7 +1,7 @@
-import { DocumentHead, routeLoader$ } from '@builder.io/qwik-city';
+import { BlogComponent } from '~/components/blog-component';
+import { routeLoader$ } from '@builder.io/qwik-city';
 import { PageTitle } from '~/components/page-title';
 import { component$ } from '@builder.io/qwik';
-import { BlogComponent } from '~/components/blog-component';
 
 export const useBlogList = routeLoader$(async () => {
   const mdxModules = import.meta.glob('/src/assets/blog/*.mdx');

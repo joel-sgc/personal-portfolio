@@ -1,6 +1,6 @@
 import { ProjectComponent } from '~/components/project-component';
 import { ProjectModal } from '~/components/project-modal';
-import { Link, routeLoader$, type DocumentHead } from '@builder.io/qwik-city';
+import { Link, routeLoader$ } from '@builder.io/qwik-city';
 import { component$, useSignal } from '@builder.io/qwik';
 import { PageTitle } from '~/components/page-title';
 import projects from '~/projects.json';

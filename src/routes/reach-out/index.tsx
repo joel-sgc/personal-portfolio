@@ -1,8 +1,4 @@
-import {
-  DocumentHead,
-  RequestHandler,
-  useLocation,
-} from '@builder.io/qwik-city';
+import { RequestHandler, useLocation } from '@builder.io/qwik-city';
 import { $, component$, useSignal } from '@builder.io/qwik';
 import { PageTitle } from '~/components/page-title';
 import { toast, Toaster } from 'qwik-sonner';
