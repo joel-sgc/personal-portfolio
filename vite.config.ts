@@ -60,7 +60,7 @@ export default defineConfig(({ command, mode }): UserConfig => {
       rollupOptions: {
         output: {
           assetFileNames: (assetInfo) => {
-            if (assetInfo.names.includes('graphic.svg')) {
+            if (assetInfo.names.includes('official-logo.svg')) {
               return 'assets/official-logo.svg';
             }
             return 'assets/[name].[hash].[ext]';
