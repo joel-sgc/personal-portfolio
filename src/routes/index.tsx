@@ -65,9 +65,9 @@ export default component$(() => {
         <p>At this very moment, I am:</p>
         <ul>
           <li>
-            A student at the{' '}
+            A Cybersecurity student at{' '}
             <span class='text-maroon font-bold'>
-              Arrupe College of Loyola University of Chicago
+              Loyola University of Chicago
             </span>
           </li>
         </ul>

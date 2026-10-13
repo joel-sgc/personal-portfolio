@@ -184,3 +184,13 @@
     }
   }
 }
+
+.blog-article img {
+  display: block;
+  width: 100%;
+  max-width: min(100%, 384px);
+  height: auto;
+  margin-block: 0.75rem;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}

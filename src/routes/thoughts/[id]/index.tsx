@@ -47,7 +47,7 @@ export default component$(() => {
   } = post.value.frontmatter;
 
   return (
-    <article class='border-l-4 border-l-foreground/25 pl-4 [&>img]:xl:!max-w-[512px] [&>img]:xl:!max-h-[512px]'>
+    <article class='blog-article border-l-4 border-l-foreground/25 pl-4'>
       {ComponentSig.value ?
         <>
           <div class='flex flex-col'>
